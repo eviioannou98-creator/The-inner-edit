@@ -1,0 +1,212 @@
+
+<!DOCTYPE html>
+<html lang="el">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#f5eee8">
+<title>The Inner Edit</title>
+<meta name="description" content="Το διαφορετικό ξεκινάει από μέσα μας. Ένας χώρος για σκέψεις, αυτογνωσία και νέες οπτικές.">
+
+<style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  background: #f5eee8;
+  color: #48252d;
+  font-family: Georgia, serif;
+}
+
+header {
+  padding: 25px 7%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #dfcec2;
+}
+
+.logo {
+  font-size: 23px;
+  letter-spacing: 3px;
+  color: #632c39;
+}
+
+nav a {
+  color: #632c39;
+  text-decoration: none;
+  margin-left: 18px;
+  font-size: 13px;
+}
+
+.hero {
+  text-align: center;
+  padding: 100px 20px 110px;
+  background: #eadbd2;
+}
+
+.eyebrow {
+  letter-spacing: 4px;
+  font: 11px Arial, sans-serif;
+  color: #98765f;
+  margin-bottom: 25px;
+}
+
+h1 {
+  font-size: clamp(42px, 9vw, 78px);
+  font-weight: normal;
+  letter-spacing: 5px;
+  color: #632c39;
+}
+
+.hero p {
+  margin-top: 25px;
+  font-size: 18px;
+  font-style: italic;
+}
+
+.hero a {
+  display: inline-block;
+  margin-top: 35px;
+  padding: 14px 28px;
+  background: #632c39;
+  color: #fff8f1;
+  text-decoration: none;
+  letter-spacing: 1px;
+  font: 12px Arial, sans-serif;
+}
+
+section {
+  padding: 75px 8%;
+}
+
+.section-title {
+  text-align: center;
+  font-size: 34px;
+  font-weight: normal;
+  margin-bottom: 15px;
+}
+
+.subtitle {
+  text-align: center;
+  color: #987b6b;
+  margin-bottom: 45px;
+  font-style: italic;
+}
+
+.categories {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 20px;
+}
+
+.category {
+  background: #fffaf5;
+  padding: 40px 22px;
+  text-align: center;
+  border: 1px solid #e6d6cb;
+}
+
+.category h3 {
+  font-size: 23px;
+  font-weight: normal;
+  margin-bottom: 12px;
+}
+
+.category p {
+  color: #91766a;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.about {
+  background: #632c39;
+  color: #fff7f0;
+  text-align: center;
+}
+
+.about p {
+  max-width: 650px;
+  margin: 25px auto 0;
+  line-height: 1.9;
+  font-size: 17px;
+}
+
+footer {
+  padding: 35px 15px;
+  text-align: center;
+  color: #987b6b;
+  font-size: 12px;
+  letter-spacing: 1px;
+}
+
+@media(max-width: 600px) {
+  header { flex-direction: column; gap: 18px; }
+  nav a { margin: 0 7px; }
+  .hero { padding: 75px 15px; }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">THE INNER EDIT</div>
+  <nav>
+    <a href="#home">Αρχική</a>
+    <a href="#discover">Εξερεύνησε</a>
+    <a href="#about">Σχετικά</a>
+  </nav>
+</header>
+
+<main>
+<section class="hero" id="home">
+  <div class="eyebrow">A DIFFERENT PERSPECTIVE</div>
+  <h1>THE INNER EDIT</h1>
+  <p>Το διαφορετικό ξεκινάει από μέσα μας.</p>
+  <a href="#discover">ΑΝΑΚΑΛΥΨΕ ΠΕΡΙΣΣΟΤΕΡΑ</a>
+</section>
+
+<section id="discover">
+  <h2 class="section-title">Μια ματιά πιο μέσα.</h2>
+  <p class="subtitle">Ιδέες, σκέψεις και νέες οπτικές.</p>
+
+  <div class="categories">
+    <article class="category">
+      <h3>Αυτογνωσία</h3>
+      <p>Ανακάλυψε τις πλευρές σου που περιμένουν να τις γνωρίσεις.</p>
+    </article>
+
+    <article class="category">
+      <h3>Σχέσεις</h3>
+      <p>Όσα συμβαίνουν ανάμεσα σε εμάς και τους άλλους.</p>
+    </article>
+
+    <article class="category">
+      <h3>Ψυχολογία</h3>
+      <p>Μια βαθύτερη ματιά στις σκέψεις και τα συναισθήματα.</p>
+    </article>
+
+    <article class="category">
+      <h3>Τρόπος ζωής</h3>
+      <p>Μικρές αλλαγές, διαφορετικές επιλογές, νέες εμπειρίες.</p>
+    </article>
+  </div>
+</section>
+
+<section class="about" id="about">
+  <h2 class="section-title">The idea behind it.</h2>
+  <p>
+    Ένας χώρος αφιερωμένος σε όσα αξίζει να ανακαλύψουμε,
+    να αμφισβητήσουμε και να δούμε με μια διαφορετική ματιά.
+    Γιατί μερικές φορές, η μεγαλύτερη αλλαγή ξεκινά
+    από τον τρόπο που βλέπουμε τον εαυτό μας.
+  </p>
+</section>
+</main>
+
+<footer>
+  THE INNER EDIT · Το διαφορετικό ξεκινάει από μέσα μας.
+</footer>
+
+</body>
+</html>
